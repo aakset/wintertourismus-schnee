@@ -7,3 +7,5 @@
 | + Wetter (Open-Meteo)                   |     2255 |      2255 |           0 | left join auf bfs_nr/jahr/monat; 0 Zeilen ohne Wetterdaten                      |
 | + Gemeinde-Stammdaten                   |     2255 |      2255 |           0 | left join auf bfs_nr (m:1); Höhe des Referenzorts                               |
 | Fehlende Zielgrösse/Wetter entfernt     |     2255 |      2255 |           0 | vertrauliche Werte ('...') im BFS                                               |
+| + Kontext (Kurs, Ferien, Feiertage) | 2255 | 2255 | 0 | left join auf jahr/monat (m:1, validate); keine Zeile verloren |
+| Corona-Monate entfernt (nur Modell) | 2255 | 2032 | -223 | Winter 2019/20 ab 03/2020 und Winter 2020/21 |
